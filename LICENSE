@@ -1,0 +1,48 @@
+Projeca Client Source License
+
+Copyright (c) 2026 Projeca (proje.ca). All rights reserved.
+
+This source code, together with the shaders, textures, models, audio and other assets
+distributed with it (the "Software"), is proprietary to Projeca ("Licensor") and is not
+open-source software. Subject to the terms of this license, Licensor grants you a limited,
+non-exclusive, non-transferable, revocable license to use, study, compile and modify the
+Software solely to create client-side modifications ("Mods") and to play Projeca on the game
+servers operated by Licensor (the "Official Servers").
+
+1. Restrictions. You shall not:
+
+   (a) distribute, publish, sublicense, sell or otherwise make available the Software, any
+       substantial portion of it, or any compiled form of it, whether modified or
+       unmodified, except that you may distribute Mods of your own authorship in source
+       code form, provided that any portion of the Software included therein is limited to
+       the minimum necessary to apply the Mod and excludes the Software's assets;
+   (b) use the Software or any portion of it to connect to, develop or operate any server
+       other than the Official Servers, or to reproduce the Official Servers or their
+       network protocol;
+   (c) incorporate any portion of the Software, including its code and assets, into any
+       other product or project;
+   (d) sell any Mod or charge any fee for access to it; or
+   (e) remove or alter this license, the THIRD_PARTY_LICENSES file, or any copyright
+       notice contained in the Software.
+
+2. Reservation of Rights. All rights not expressly granted in this license are reserved by
+   Licensor. Without limiting the foregoing, Licensor reserves the right, at its sole
+   discretion and without notice, to modify, suspend or discontinue the Software, its
+   network protocol and its mod interface; to suspend any user account or its access to the
+   Official Servers; and all rights in the name "Projeca" and its associated marks and
+   domain names, none of which are licensed hereunder.
+
+3. Third-Party Components. Portions of the Software are licensed by third parties under the
+   terms set out in the THIRD_PARTY_LICENSES file. Those terms govern such portions, and
+   nothing in this license limits your rights under them.
+
+4. Termination. This license terminates automatically upon any breach of its terms. Upon
+   termination, you shall cease all use of the Software and destroy all copies in your
+   possession or control.
+
+5. Disclaimer of Warranty; Limitation of Liability. THE SOFTWARE IS PROVIDED "AS IS",
+   WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+   NO EVENT SHALL LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+   AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
